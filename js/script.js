@@ -165,6 +165,3 @@ document.addEventListener('DOMContentLoaded', () => {
 
   animate();
 })();
-
-
-
